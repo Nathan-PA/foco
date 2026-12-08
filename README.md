@@ -1,5 +1,7 @@
 # Foco
 
+[![CI](https://github.com/Nathan-PA/foco/actions/workflows/ci.yml/badge.svg)](https://github.com/Nathan-PA/foco/actions/workflows/ci.yml)
+
 PWA gamificado para acompanhar hábitos, estudos, metas, alimentação, peso e treinos. Funciona offline, sem servidor e sem conta: todos os dados ficam no `localStorage` do seu navegador.
 
 HTML, CSS e JavaScript puros (módulos ES), sem etapa de build e sem dependências em tempo de execução.
